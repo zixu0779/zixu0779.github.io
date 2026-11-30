@@ -31,4 +31,4 @@ assert.throws(()=>checkRefresh(token({exp:1})));
 
 const {failureMessage}=require('../lib/steam-auth/refresh.cjs');
 assert.equal(failureMessage({code:'ETIMEDOUT',eresult:5,message:'secret-token',stack:'secret-stack'}), 'Steam renewal failed at environment; code=ETIMEDOUT; Steam EResult=5. Previous published data retained.');
-assert.equal(failureMessage({code:'secret-token',eresult:'secret-token'}), 'Steam renewal failed at environment. Previous published data retained.');
+assert.equal(failureMessage({source:'secret-token',code:'secret-token',eresult:'secret-token'}), 'Steam renewal failed at environment. Previous published data retained.');
