@@ -28,3 +28,7 @@ assert.throws(()=>checkRefresh(token({exp:1})));
  await assert.rejects(refresh({renewRefreshToken:async()=>{throw Error('revoked')}},key));
  console.log('Encrypted state integrity, account/platform checks, rotation persistence and failure handling passed');
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+const {failureMessage}=require('../lib/steam-auth/refresh.cjs');
+assert.equal(failureMessage({code:'ETIMEDOUT',eresult:5,message:'secret-token',stack:'secret-stack'}), 'Steam renewal failed at environment; code=ETIMEDOUT; Steam EResult=5. Previous published data retained.');
+assert.equal(failureMessage({code:'secret-token',eresult:'secret-token'}), 'Steam renewal failed at environment. Previous published data retained.');
