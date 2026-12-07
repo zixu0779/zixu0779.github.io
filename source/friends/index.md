@@ -23,7 +23,16 @@ date: 2023-04-27 00:20:43
   url: https://joker233.top
   desc: Aspiring to master the art of pwn.
   image: images/friends/ret2-joker233.webp
-  color: "#FF1493"
+  color: "#db78b2"
+  text_color: "#db78b2"
+  text_color_dark: "#db78b2"
+- site: ToolKnit
+  url: https://toolknit.com
+  desc: 125 个免费在线工具，全部在浏览器本地运行，不上传文件、无需注册。
+  image: https://toolknit.com/assets/img/changelog/toolknit-journey-20261030.webp
+  color: "#7D6A4A"
+  text_color: "#ad905d"
+  text_color_dark: "#ad905d"
 {% endlinks %}
 
 {% raw %}

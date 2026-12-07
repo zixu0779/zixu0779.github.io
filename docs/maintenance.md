@@ -91,6 +91,12 @@ pnpm install --frozen-lockfile
 
 沿用 ShokaX 的 `outime` 功能：启用后，**仅当最后更新年份早于当前年份**时显示。`days` 保留兼容但不再作为判断阈值。提示位于正文开头，使用“这是一篇发布于 XXXX年X月X日的文章，最后一次更新在 N 天前，…”的形式。逻辑和中文模板由 `lib/theme-patches.js` 维护，不再另外实现一套提醒。
 
+## 友链配色
+
+友链在 `source/friends/index.md` 与 `en/friends/index.md` 的 `links` 配置中维护。`color` 控制卡片高亮背景，也是默认标题色。可选的 `text_color` 单独设置普通状态的标题色，`text_color_dark` 设置深色模式标题色；两者使用带 `#` 的六位十六进制颜色。深色模式依次回退到 `text_color`、原有 `color`，均不填写时保持主题原样。描述继续使用正文色，悬停文字继续由主题处理，不受这两个字段影响。
+
+渲染支持由 `lib/theme-patches.js` 安装到主题的 `links` 标签，通用样式在 `source/_data/custom.styl`，无需为站点网址单独写 CSS。修改双语配置后同步英文稿的 `source_digest`。
+
 ## 图片、封面和头像
 
 正文继续使用普通 Markdown：

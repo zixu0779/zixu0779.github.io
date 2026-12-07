@@ -11,7 +11,7 @@ for (const file of ['public/index.html', 'public/friends/index.html']) {
   assert(!/href="\/categories\/[^#"][^"]*"/.test(fs.readFileSync(file, 'utf8')), 'no links lead to removed category pages');
 }
 const friends = fs.readFileSync('public/friends/index.html', 'utf8');
-assert.equal((friends.match(/data-avatar-fallback=/g) || []).length, 3);
+assert.equal((friends.match(/data-avatar-fallback=/g) || []).length, 4);
 assert(friends.includes('data-friend-copy="#d47e9a"'));
 assert(friends.includes('如未提供颜色'));
 console.log('Category coverage, directory links and friend avatar/config fields verified');

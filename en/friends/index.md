@@ -1,7 +1,7 @@
 ---
 title: Friends
 translation_id: page-friends
-source_digest: 6025032b42389c20c5c076806d63024dabcb979b93286d781e5994e3d7dc661e
+source_digest: e475b6065f979e52c3a321994e547be901a9ae77f5702effdee8dc17ef2c3d1a
 sections:
   friends: 友链
 ---
@@ -24,7 +24,16 @@ sections:
   url: https://joker233.top
   desc: Aspiring to master the art of pwn.
   image: images/friends/ret2-joker233.webp
-  color: "#FF1493"
+  color: "#db78b2"
+  text_color: "#db78b2"
+  text_color_dark: "#db78b2"
+- site: ToolKnit
+  url: https://toolknit.com
+  desc: 125 free online tools, all running locally in your browser. No file uploads or registration required.
+  image: https://toolknit.com/assets/img/changelog/toolknit-journey-20261030.webp
+  color: "#7D6A4A"
+  text_color: "#ad905d"
+  text_color_dark: "#ad905d"
 {% endlinks %}
 
 {% raw %}

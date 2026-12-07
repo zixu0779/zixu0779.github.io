@@ -47,7 +47,7 @@ assert(!about.includes('许可协议。转载请注明出处'));
 assert(about.includes('thyuu-author-modules'));
 assert.equal((about.match(/<section class="(?:place|mbti) column(?: |")/g) || []).length, 2);
 const friends = fs.readFileSync('public/friends/index.html', 'utf8');
-assert.equal((friends.match(/class="avatar-initial"/g) || []).length, 3);
+assert.equal((friends.match(/class="avatar-initial"/g) || []).length, 4);
 assert(friends.includes('如未提供颜色，将参考站点主色调选择配色。'));
 console.log('Pending/loaded/failed avatars, shared hover highlight and independent about modules verified');
 
